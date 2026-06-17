@@ -1,0 +1,27 @@
+# --- macOS / editor junk ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- demo scratch ---
+demo/frames/
+demo/palette.png
+
+# --- local scratch assets (NOT part of the tool; kept out of the public repo) ---
+# These are personal images that happened to live in this working folder.
+RESUMETOSONG.png
+head.png
+modified_head.png
+logoraw.png
+logonotext.png
+old/
+modified_*.png
+*_#*.png
+lockblack.png

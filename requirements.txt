@@ -1,0 +1,4 @@
+Pillow>=9.0
+# numpy is optional — forcecolor falls back to pure Pillow without it,
+# but installing it makes large batches noticeably faster.
+numpy>=1.20
